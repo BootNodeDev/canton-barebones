@@ -1,5 +1,11 @@
 # @bootnodedev/canton-barebones
 
+## 0.9.0
+
+### Minor Changes
+
+- 8023732: Update Splice to 0.11.0
+
 ## 0.8.0
 
 ### Minor Changes
